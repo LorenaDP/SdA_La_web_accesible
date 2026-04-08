@@ -1,0 +1,1736 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>202604081652409I5R1O</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260408165240QWHL4B</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>3.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>&quot;La Web Accesible: Reconstrucción Dinámica&quot; (utilización del DOM)</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Lorena Díaz Peláez</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Crear una herramienta que permita a usuarios con dificultades visuales modificar la estructura de cualquier página (aumentar tamaños de fuentes, cambiar contrastes de nodos específicos o reordenar párrafos) utilizando exclusivamente el árbol de nodos (DOM)</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0-rc1</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1775659738160</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mnq5ymmu-doc5w92sr</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Situación de aprendizaje: &quot;La Web Accesible: Reconstrucción Dinámica&quot;</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Situación de aprendizaje: &quot;La Web Accesible: Reconstrucción Dinámica&quot;</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Situación de aprendizaje: &quot;La Web Accesible: Reconstrucción Dinámica&quot;</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnq5ymmu-doc5w92sr</odePageId>
+      <odeBlockId>20260408124054HYEEJW</odeBlockId>
+      <blockName>Descripción de la SdA</blockName>
+      <iconName>draw</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnq5ymmu-doc5w92sr</odePageId>
+          <odeBlockId>20260408124054HYEEJW</odeBlockId>
+          <odeIdeviceId>20260408130106783ZU4</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p>La presente situación de aprendizaje, titulada “La Web Accesible: Reconstrucción Dinámica”, se centra en la utilidad social del desarrollo web y en la capacidad de adaptación de las interfaces digitales a las necesidades de los usuarios.</p>
+<p>El alumnado desarrollará una herramienta web que permita mejorar la accesibilidad de cualquier página, especialmente para personas con dificultades visuales. Para ello, se trabajará exclusivamente con la manipulación del árbol de nodos (DOM), permitiendo modificar dinámicamente aspectos como el tamaño de fuente, el contraste o la organización de los elementos.</p>
+<p>Esta propuesta busca no solo el desarrollo de competencias técnicas relacionadas con el manejo del DOM, sino también la sensibilización hacia la inclusión digital y el diseño accesible</p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260408130106783ZU4","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La presente situación de aprendizaje, titulada “La Web Accesible: Reconstrucción Dinámica”, se centra en la utilidad social del desarrollo web y en la capacidad de adaptación de las interfaces digitales a las necesidades de los usuarios.</p>\n<p>El alumnado desarrollará una herramienta web que permita mejorar la accesibilidad de cualquier página, especialmente para personas con dificultades visuales. Para ello, se trabajará exclusivamente con la manipulación del árbol de nodos (DOM), permitiendo modificar dinámicamente aspectos como el tamaño de fuente, el contraste o la organización de los elementos.</p>\n<p>Esta propuesta busca no solo el desarrollo de competencias técnicas relacionadas con el manejo del DOM, sino también la sensibilización hacia la inclusión digital y el diseño accesible</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnq5ymmu-doc5w92sr</odePageId>
+      <odeBlockId>20260408124054RAMQOS</odeBlockId>
+      <blockName>Etapa educativa y nivel</blockName>
+      <iconName>activity</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnq5ymmu-doc5w92sr</odePageId>
+          <odeBlockId>20260408124054RAMQOS</odeBlockId>
+          <odeIdeviceId>20260408130643725FAP</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p>Formación Profesional de Grado Superior, 2º curso del ciclo de Desarrollo de Aplicaciones Web (DAW).</p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260408130643725FAP","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Formación Profesional de Grado Superior, 2º curso del ciclo de Desarrollo de Aplicaciones Web (DAW).</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnq5ymmu-doc5w92sr</odePageId>
+      <odeBlockId>20260408124054JRALKJ</odeBlockId>
+      <blockName>Agrupamientos y organización</blockName>
+      <iconName>activity</iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnq5ymmu-doc5w92sr</odePageId>
+          <odeBlockId>20260408124054JRALKJ</odeBlockId>
+          <odeIdeviceId>202604081308094926X2</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p>Se trabajará mediante una combinación de:</p>
+<ul>
+<li>Trabajo individual en el entorno de desarrollo y consola del navegador.</li>
+<li>Trabajo cooperativo en grupos heterogéneos de tres personas para el desarrollo de los productos finales.</li>
+</ul>
+<p>Esta organización responde a los principios del Diseño Universal para el Aprendizaje (DUA), favoreciendo distintos ritmos y estilos de aprendizaje.</p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"202604081308094926X2","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Se trabajará mediante una combinación de:</p>\n<ul>\n<li>Trabajo individual en el entorno de desarrollo y consola del navegador.</li>\n<li>Trabajo cooperativo en grupos heterogéneos de tres personas para el desarrollo de los productos finales.</li>\n</ul>\n<p>Esta organización responde a los principios del Diseño Universal para el Aprendizaje (DUA), favoreciendo distintos ritmos y estilos de aprendizaje.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnq5ymmu-doc5w92sr</odePageId>
+      <odeBlockId>20260408124054WFTTFK</odeBlockId>
+      <blockName>Temporalización</blockName>
+      <iconName>activity</iconName>
+      <odePagStructureOrder>4</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnq5ymmu-doc5w92sr</odePageId>
+          <odeBlockId>20260408124054WFTTFK</odeBlockId>
+          <odeIdeviceId>20260408131030127VS0</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p>Duración total: 4 sesiones de 50 minutos</p>
+<ul>
+<li><strong>Sesión 1 y 2:</strong><br>Introducción al árbol de nodos (DOM), tipos de nodos y métodos de acceso.<br>Creación, inserción y eliminación dinámica de elementos.</li>
+<li><strong>Sesión 3 y 4:</strong><br>Desarrollo de los productos finales y pruebas en distintos navegadores.</li>
+</ul><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260408131030127VS0","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Duración total: 4 sesiones de 50 minutos</p>\n<ul>\n<li><strong>Sesión 1 y 2:</strong><br />Introducción al árbol de nodos (DOM), tipos de nodos y métodos de acceso.<br />Creación, inserción y eliminación dinámica de elementos.</li>\n<li><strong>Sesión 3 y 4:</strong><br />Desarrollo de los productos finales y pruebas en distintos navegadores.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnq5ymmu-doc5w92sr</odePageId>
+      <odeBlockId>20260408124054OZTRKB</odeBlockId>
+      <blockName>Productos finales</blockName>
+      <iconName>activity</iconName>
+      <odePagStructureOrder>5</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnq5ymmu-doc5w92sr</odePageId>
+          <odeBlockId>20260408124054OZTRKB</odeBlockId>
+          <odeIdeviceId>20260408131207603HCI</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p>El alumnado desarrollará los siguientes productos:</p>
+<ul>
+<li><strong>Podcast:</strong><br>“Hablamos de DOM y Accesibilidad”, en el que se simula una entrevista sobre la importancia del acceso a los nodos en herramientas de asistencia.</li>
+<li><strong>Infografía interactiva:</strong><br>Un selector de estilos en tiempo real que permita visualizar cómo métodos como setAttribute o className modifican la presentación de una página web.</li>
+</ul><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260408131207603HCI","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El alumnado desarrollará los siguientes productos:</p>\n<ul>\n<li><strong>Podcast:</strong><br />“Hablamos de DOM y Accesibilidad”, en el que se simula una entrevista sobre la importancia del acceso a los nodos en herramientas de asistencia.</li>\n<li><strong>Infografía interactiva:</strong><br />Un selector de estilos en tiempo real que permita visualizar cómo métodos como setAttribute o className modifican la presentación de una página web.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnq5ymmu-doc5w92sr</odePageId>
+      <odeBlockId>20260408124054PLUUGT</odeBlockId>
+      <blockName>Herramientas tecnológicas</blockName>
+      <iconName>activity</iconName>
+      <odePagStructureOrder>6</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnq5ymmu-doc5w92sr</odePageId>
+          <odeBlockId>20260408124054PLUUGT</odeBlockId>
+          <odeIdeviceId>202604081313033752D8</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><ul>
+<li>Visual Studio Code</li>
+<li>Consola de desarrollo de navegadores (Chrome / Firefox)</li>
+<li>eXelearning para la presentación del trabajo</li>
+<li>Recursos web y documentación técnica</li>
+</ul><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"202604081313033752D8","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ul>\n<li>Visual Studio Code</li>\n<li>Consola de desarrollo de navegadores (Chrome / Firefox)</li>\n<li>eXelearning para la presentación del trabajo</li>\n<li>Recursos web y documentación técnica</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnq5ymmz-9ria8780z</odePageId>
+  <odeParentPageId>page-mnq5ymmu-doc5w92sr</odeParentPageId>
+  <pageName>1. Intención educativa</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Intención educativa</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Intención educativa</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnq5ymmz-9ria8780z</odePageId>
+      <odeBlockId>20260408124054JSTLTY</odeBlockId>
+      <blockName>Justificación de la situación de aprendizaje</blockName>
+      <iconName>think</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnq5ymmz-9ria8780z</odePageId>
+          <odeBlockId>20260408124054JSTLTY</odeBlockId>
+          <odeIdeviceId>20260408132138902RUH</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p>La presente situación de aprendizaje tiene como objetivo desarrollar en el alumnado competencias técnicas relacionadas con la manipulación del árbol de nodos (DOM), aplicadas a un contexto real y significativo como es la accesibilidad web.</p>
+<p>En la actualidad, gran parte de los contenidos digitales no están diseñados teniendo en cuenta la diversidad de usuarios, lo que genera barreras de acceso, especialmente para personas con dificultades visuales. A través de esta propuesta, el alumnado no solo adquiere conocimientos técnicos, sino que también toma conciencia de la importancia de diseñar aplicaciones inclusivas y adaptables.</p>
+<p>Además, se fomenta el aprendizaje significativo al trabajar sobre un problema real, promoviendo la autonomía, el pensamiento crítico y la capacidad de aplicar soluciones tecnológicas a necesidades sociales.</p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260408132138902RUH","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La presente situación de aprendizaje tiene como objetivo desarrollar en el alumnado competencias técnicas relacionadas con la manipulación del árbol de nodos (DOM), aplicadas a un contexto real y significativo como es la accesibilidad web.</p>\n<p>En la actualidad, gran parte de los contenidos digitales no están diseñados teniendo en cuenta la diversidad de usuarios, lo que genera barreras de acceso, especialmente para personas con dificultades visuales. A través de esta propuesta, el alumnado no solo adquiere conocimientos técnicos, sino que también toma conciencia de la importancia de diseñar aplicaciones inclusivas y adaptables.</p>\n<p>Además, se fomenta el aprendizaje significativo al trabajar sobre un problema real, promoviendo la autonomía, el pensamiento crítico y la capacidad de aplicar soluciones tecnológicas a necesidades sociales.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnq5ymmz-9ria8780z</odePageId>
+      <odeBlockId>20260408124054PXTAGY</odeBlockId>
+      <blockName>Impacto esperado en el alumnado</blockName>
+      <iconName>think</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnq5ymmz-9ria8780z</odePageId>
+          <odeBlockId>20260408124054PXTAGY</odeBlockId>
+          <odeIdeviceId>20260408132249491V1N</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p>Impacto esperado en el alumnado<br>Se espera que el alumnado:</p>
+<ul>
+<li>Sea capaz de manipular dinámicamente la estructura de una página web mediante el uso del DOM.</li>
+<li>Comprenda la importancia de la accesibilidad en el desarrollo web.</li>
+<li>Desarrolle una actitud crítica hacia el diseño de interfaces digitales.</li>
+<li>Aplique soluciones tecnológicas orientadas a la mejora de la experiencia de usuario.</li>
+</ul><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260408132249491V1N","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Impacto esperado en el alumnado<br />Se espera que el alumnado:</p>\n<ul>\n<li>Sea capaz de manipular dinámicamente la estructura de una página web mediante el uso del DOM.</li>\n<li>Comprenda la importancia de la accesibilidad en el desarrollo web.</li>\n<li>Desarrolle una actitud crítica hacia el diseño de interfaces digitales.</li>\n<li>Aplique soluciones tecnológicas orientadas a la mejora de la experiencia de usuario.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnq5ymmz-9ria8780z</odePageId>
+      <odeBlockId>20260408124054WTVGRJ</odeBlockId>
+      <blockName>Relación con los ODS y los retos del siglo XXI</blockName>
+      <iconName>think</iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnq5ymmz-9ria8780z</odePageId>
+          <odeBlockId>20260408124054WTVGRJ</odeBlockId>
+          <odeIdeviceId>20260408132340438PK4</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p>Esta situación de aprendizaje se vincula directamente con los Objetivos de Desarrollo Sostenible (ODS), especialmente con:</p>
+<ul>
+<li><strong>ODS 10: </strong>Reducción de las desigualdades, al promover el acceso equitativo a la información digital mediante el diseño de herramientas accesibles.</li>
+<li><strong>ODS 4: </strong>Educación de calidad, fomentando el uso de metodologías activas y el desarrollo de competencias digitales clave.</li>
+</ul>
+<p>Asimismo, se relaciona con los retos del siglo XXI, como la inclusión digital, el uso responsable de la tecnología y el desarrollo de soluciones innovadoras con impacto social.</p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260408132340438PK4","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Esta situación de aprendizaje se vincula directamente con los Objetivos de Desarrollo Sostenible (ODS), especialmente con:</p>\n<ul>\n<li><strong>ODS 10: </strong>Reducción de las desigualdades, al promover el acceso equitativo a la información digital mediante el diseño de herramientas accesibles.</li>\n<li><strong>ODS 4: </strong>Educación de calidad, fomentando el uso de metodologías activas y el desarrollo de competencias digitales clave.</li>\n</ul>\n<p>Asimismo, se relaciona con los retos del siglo XXI, como la inclusión digital, el uso responsable de la tecnología y el desarrollo de soluciones innovadoras con impacto social.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnq5ymmz-jqo6cjn3i</odePageId>
+  <odeParentPageId>page-mnq5ymmu-doc5w92sr</odeParentPageId>
+  <pageName>2. Elementos curriculares</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Elementos curriculares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Elementos curriculares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>2. Elementos curriculares</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnq5ymmz-jqo6cjn3i</odePageId>
+      <odeBlockId>20260408124054WDRCXE</odeBlockId>
+      <blockName>Competencias clave</blockName>
+      <iconName>book</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnq5ymmz-jqo6cjn3i</odePageId>
+          <odeBlockId>20260408124054WDRCXE</odeBlockId>
+          <odeIdeviceId>20260408132653920QID</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p>La situación de aprendizaje contribuye al desarrollo de las siguientes competencias clave:</p>
+<ul>
+<li><strong>Competencia digital (CD):</strong> Uso de herramientas tecnológicas y manipulación del DOM para la creación de soluciones web accesibles.</li>
+<li><strong>Aprender a aprender (CAA): </strong>Desarrollo de estrategias para resolver problemas técnicos de forma autónoma.</li>
+<li><strong>Competencia en sentido de la iniciativa y espíritu emprendedor (CE):</strong> Diseño de soluciones innovadoras orientadas a mejorar la experiencia de usuario.</li>
+<li><strong>Competencia personal, social y de aprender a aprender (CPSAA): </strong>Trabajo colaborativo y reflexión sobre el impacto social de la tecnología.</li>
+</ul><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260408132653920QID","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La situación de aprendizaje contribuye al desarrollo de las siguientes competencias clave:</p>\n<ul>\n<li><strong>Competencia digital (CD):</strong> Uso de herramientas tecnológicas y manipulación del DOM para la creación de soluciones web accesibles.</li>\n<li><strong>Aprender a aprender (CAA): </strong>Desarrollo de estrategias para resolver problemas técnicos de forma autónoma.</li>\n<li><strong>Competencia en sentido de la iniciativa y espíritu emprendedor (CE):</strong> Diseño de soluciones innovadoras orientadas a mejorar la experiencia de usuario.</li>\n<li><strong>Competencia personal, social y de aprender a aprender (CPSAA): </strong>Trabajo colaborativo y reflexión sobre el impacto social de la tecnología.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnq5ymmz-jqo6cjn3i</odePageId>
+      <odeBlockId>20260408124054BUUBST</odeBlockId>
+      <blockName>Competencias específicas (DWEC)</blockName>
+      <iconName>book</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnq5ymmz-jqo6cjn3i</odePageId>
+          <odeBlockId>20260408124054BUUBST</odeBlockId>
+          <odeIdeviceId>202604081328046678PR</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><ul>
+<li>Desarrollar aplicaciones web en entorno cliente utilizando lenguajes de programación y herramientas específicas.</li>
+<li>Manipular dinámicamente documentos HTML mediante el uso del DOM.</li>
+<li>Diseñar interfaces web adaptadas a distintos contextos de uso, teniendo en cuenta criterios de accesibilidad.</li>
+</ul><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"202604081328046678PR","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ul>\n<li>Desarrollar aplicaciones web en entorno cliente utilizando lenguajes de programación y herramientas específicas.</li>\n<li>Manipular dinámicamente documentos HTML mediante el uso del DOM.</li>\n<li>Diseñar interfaces web adaptadas a distintos contextos de uso, teniendo en cuenta criterios de accesibilidad.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnq5ymmz-jqo6cjn3i</odePageId>
+      <odeBlockId>20260408124054VUKSGW</odeBlockId>
+      <blockName>Saberes básicos</blockName>
+      <iconName>book</iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnq5ymmz-jqo6cjn3i</odePageId>
+          <odeBlockId>20260408124054VUKSGW</odeBlockId>
+          <odeIdeviceId>20260408132836355EZW</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><ul>
+<li>Estructura del árbol jerárquico de objetos (DOM).</li>
+<li>Tipos de nodos y sus propiedades (nodeName, nodeType, nodeValue).</li>
+<li>Métodos de acceso a elementos (getElementById, querySelector).</li>
+<li>Manipulación de contenido y atributos (innerHTML, setAttribute, className).</li>
+<li>Creación, inserción y eliminación de nodos (createElement, appendChild, removeChild).</li>
+</ul><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260408132836355EZW","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ul>\n<li>Estructura del árbol jerárquico de objetos (DOM).</li>\n<li>Tipos de nodos y sus propiedades (nodeName, nodeType, nodeValue).</li>\n<li>Métodos de acceso a elementos (getElementById, querySelector).</li>\n<li>Manipulación de contenido y atributos (innerHTML, setAttribute, className).</li>\n<li>Creación, inserción y eliminación de nodos (createElement, appendChild, removeChild).</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnq5ymmz-jqo6cjn3i</odePageId>
+      <odeBlockId>20260408124054NDLRUY</odeBlockId>
+      <blockName>Criterios de evaluación</blockName>
+      <iconName>book</iconName>
+      <odePagStructureOrder>4</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnq5ymmz-jqo6cjn3i</odePageId>
+          <odeBlockId>20260408124054NDLRUY</odeBlockId>
+          <odeIdeviceId>2026040813381183616J</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><ul>
+<li>Modificar dinámicamente la estructura de un documento HTML en respuesta a eventos.</li>
+<li>Aplicar correctamente métodos de acceso y manipulación del DOM.</li>
+<li>Desarrollar soluciones funcionales que mejoren la accesibilidad de una página web.</li>
+<li>Garantizar la compatibilidad del código en distintos navegadores.</li>
+<li>Presentar el resultado de forma clara y estructurada mediante los productos finales.</li>
+</ul><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"2026040813381183616J","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ul>\n<li>Modificar dinámicamente la estructura de un documento HTML en respuesta a eventos.</li>\n<li>Aplicar correctamente métodos de acceso y manipulación del DOM.</li>\n<li>Desarrollar soluciones funcionales que mejoren la accesibilidad de una página web.</li>\n<li>Garantizar la compatibilidad del código en distintos navegadores.</li>\n<li>Presentar el resultado de forma clara y estructurada mediante los productos finales.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnq5ymn0-a1jtotbtl</odePageId>
+  <odeParentPageId>page-mnq5ymmu-doc5w92sr</odeParentPageId>
+  <pageName>3. Metodologías activas</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Metodologías activas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Metodologías activas</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnq5ymn0-a1jtotbtl</odePageId>
+      <odeBlockId>20260408124054ZIGKYD</odeBlockId>
+      <blockName>Metodología principal: Aprendizaje-Servicio (ApS)</blockName>
+      <iconName>competencies</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnq5ymn0-a1jtotbtl</odePageId>
+          <odeBlockId>20260408124054ZIGKYD</odeBlockId>
+          <odeIdeviceId>202604081339368052ZG</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p>La situación de aprendizaje se basa principalmente en la metodología de Aprendizaje-Servicio (ApS), en la que el alumnado desarrolla un producto con una utilidad social real.</p>
+<p>En este caso, el alumnado diseñará una herramienta orientada a mejorar la accesibilidad web, permitiendo adaptar la visualización de páginas para usuarios con dificultades visuales. De esta forma, el aprendizaje técnico del DOM se vincula directamente con una necesidad social, favoreciendo un aprendizaje más significativo y contextualizado.</p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"202604081339368052ZG","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La situación de aprendizaje se basa principalmente en la metodología de Aprendizaje-Servicio (ApS), en la que el alumnado desarrolla un producto con una utilidad social real.</p>\n<p>En este caso, el alumnado diseñará una herramienta orientada a mejorar la accesibilidad web, permitiendo adaptar la visualización de páginas para usuarios con dificultades visuales. De esta forma, el aprendizaje técnico del DOM se vincula directamente con una necesidad social, favoreciendo un aprendizaje más significativo y contextualizado.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnq5ymn0-a1jtotbtl</odePageId>
+      <odeBlockId>20260408124054OVXVGO</odeBlockId>
+      <blockName>Otras metodologías empleadas</blockName>
+      <iconName>competencies</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnq5ymn0-a1jtotbtl</odePageId>
+          <odeBlockId>20260408124054OVXVGO</odeBlockId>
+          <odeIdeviceId>202604081340374165NR</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p>Además del Aprendizaje-Servicio, se incorporan otras metodologías activas:</p>
+<ul>
+<li><strong>Aprendizaje basado en proyectos (ABP):</strong> El alumnado desarrolla un producto final (herramienta de accesibilidad + infografía + podcast), integrando distintos conocimientos y habilidades.</li>
+<li><strong>Aprendizaje cooperativo:</strong> Trabajo en grupos heterogéneos que favorece la colaboración, el reparto de tareas y el aprendizaje entre iguales.</li>
+<li><strong>Aprendizaje activo y práctico:</strong> Uso constante del entorno de desarrollo y la consola del navegador para experimentar, probar y resolver problemas reales.</li>
+</ul><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"202604081340374165NR","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Además del Aprendizaje-Servicio, se incorporan otras metodologías activas:</p>\n<ul>\n<li><strong>Aprendizaje basado en proyectos (ABP):</strong> El alumnado desarrolla un producto final (herramienta de accesibilidad + infografía + podcast), integrando distintos conocimientos y habilidades.</li>\n<li><strong>Aprendizaje cooperativo:</strong> Trabajo en grupos heterogéneos que favorece la colaboración, el reparto de tareas y el aprendizaje entre iguales.</li>\n<li><strong>Aprendizaje activo y práctico:</strong> Uso constante del entorno de desarrollo y la consola del navegador para experimentar, probar y resolver problemas reales.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnq5ymn0-a1jtotbtl</odePageId>
+      <odeBlockId>20260408124054AHZDPL</odeBlockId>
+      <blockName>Principios metodológicos</blockName>
+      <iconName>competencies</iconName>
+      <odePagStructureOrder>3</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnq5ymn0-a1jtotbtl</odePageId>
+          <odeBlockId>20260408124054AHZDPL</odeBlockId>
+          <odeIdeviceId>20260408134222104662</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><ul>
+<li>Aprendizaje centrado en el alumnado.</li>
+<li>Enfoque práctico y aplicado.</li>
+<li>Resolución de problemas reales.</li>
+<li>Desarrollo de la autonomía y el pensamiento crítico.</li>
+<li>Uso de herramientas digitales como medio de aprendizaje.</li>
+</ul><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260408134222104662","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ul>\n<li>Aprendizaje centrado en el alumnado.</li>\n<li>Enfoque práctico y aplicado.</li>\n<li>Resolución de problemas reales.</li>\n<li>Desarrollo de la autonomía y el pensamiento crítico.</li>\n<li>Uso de herramientas digitales como medio de aprendizaje.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnq5ymn0-dd2lgvjds</odePageId>
+  <odeParentPageId>page-mnq5ymmu-doc5w92sr</odeParentPageId>
+  <pageName>4. Vinculación con el centro</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Vinculación con el centro</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Vinculación con el centro</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnq5ymn0-dd2lgvjds</odePageId>
+      <odeBlockId>20260408124054HRUTIS</odeBlockId>
+      <blockName>Relación con los proyectos y programas del centro</blockName>
+      <iconName>collaborative</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnq5ymn0-dd2lgvjds</odePageId>
+          <odeBlockId>20260408124054HRUTIS</odeBlockId>
+          <odeIdeviceId>20260408134336850KUU</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p>La presente situación de aprendizaje se vincula con distintos proyectos y programas del centro educativo, contribuyendo a su desarrollo de manera transversal:</p>
+<ul>
+<li><strong>PLEI (Plan de Lectura, Escritura e Investigación):</strong><br>El alumnado desarrolla competencias relacionadas con la comprensión y producción de información digital, especialmente mediante la elaboración del podcast y la infografía interactiva, que requieren organizar, sintetizar y comunicar contenidos de forma clara.</li>
+<li><strong>PAD (Plan de Atención a la Diversidad):</strong><br>La propuesta incorpora principios del Diseño Universal para el Aprendizaje (DUA), ofreciendo diferentes formas de acceso a los contenidos, distintos tipos de actividades y variedad en los productos finales, facilitando la inclusión de todo el alumnado.</li>
+<li><strong>Plan de Digitalización del centro:</strong><br>Se promueve el uso de herramientas digitales y el desarrollo de la competencia digital a través del uso de entornos de programación, herramientas de creación de contenidos y recursos tecnológicos.</li>
+<li><strong>Proyecto de convivencia e inclusión:</strong><br>La temática de la accesibilidad web fomenta valores como la empatía, la inclusión y el respeto a la diversidad, sensibilizando al alumnado sobre la importancia de diseñar soluciones tecnológicas accesibles para todas las personas.</li>
+</ul><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260408134336850KUU","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>La presente situación de aprendizaje se vincula con distintos proyectos y programas del centro educativo, contribuyendo a su desarrollo de manera transversal:</p>\n<ul>\n<li><strong>PLEI (Plan de Lectura, Escritura e Investigación):</strong><br />El alumnado desarrolla competencias relacionadas con la comprensión y producción de información digital, especialmente mediante la elaboración del podcast y la infografía interactiva, que requieren organizar, sintetizar y comunicar contenidos de forma clara.</li>\n<li><strong>PAD (Plan de Atención a la Diversidad):</strong><br />La propuesta incorpora principios del Diseño Universal para el Aprendizaje (DUA), ofreciendo diferentes formas de acceso a los contenidos, distintos tipos de actividades y variedad en los productos finales, facilitando la inclusión de todo el alumnado.</li>\n<li><strong>Plan de Digitalización del centro:</strong><br />Se promueve el uso de herramientas digitales y el desarrollo de la competencia digital a través del uso de entornos de programación, herramientas de creación de contenidos y recursos tecnológicos.</li>\n<li><strong>Proyecto de convivencia e inclusión:</strong><br />La temática de la accesibilidad web fomenta valores como la empatía, la inclusión y el respeto a la diversidad, sensibilizando al alumnado sobre la importancia de diseñar soluciones tecnológicas accesibles para todas las personas.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnq5ymn1-a9020pfvk</odePageId>
+  <odeParentPageId>page-mnq5ymmu-doc5w92sr</odeParentPageId>
+  <pageName>5. Actividades complementarias</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Actividades complementarias</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Actividades complementarias</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnq5ymn1-a9020pfvk</odePageId>
+      <odeBlockId>20260408124054IXQITA</odeBlockId>
+      <blockName>Actividades complementarias y extraescolares</blockName>
+      <iconName>discuss</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnq5ymn1-a9020pfvk</odePageId>
+          <odeBlockId>20260408124054IXQITA</odeBlockId>
+          <odeIdeviceId>202604081354337499SN</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p>En relación con esta situación de aprendizaje, se proponen las siguientes actividades complementarias:</p>
+<ul>
+<li><strong>Análisis de páginas web reales desde el punto de vista de la accesibilidad:</strong><br>El alumnado explorará diferentes sitios web para identificar problemas de accesibilidad y proponer mejoras, aplicando los conocimientos adquiridos en el aula.</li>
+<li><strong>Visualización de recursos audiovisuales especializados:</strong><br>Se utilizarán vídeos y recursos divulgativos sobre accesibilidad digital y experiencia de usuario para reforzar la sensibilización del alumnado.</li>
+<li><strong>Debate guiado sobre inclusión digital:</strong><br>Se fomentará la reflexión sobre la importancia de diseñar tecnologías accesibles para todos los usuarios, relacionándolo con el impacto social del desarrollo web.</li>
+</ul><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"202604081354337499SN","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En relación con esta situación de aprendizaje, se proponen las siguientes actividades complementarias:</p>\n<ul>\n<li><strong>Análisis de páginas web reales desde el punto de vista de la accesibilidad:</strong><br />El alumnado explorará diferentes sitios web para identificar problemas de accesibilidad y proponer mejoras, aplicando los conocimientos adquiridos en el aula.</li>\n<li><strong>Visualización de recursos audiovisuales especializados:</strong><br />Se utilizarán vídeos y recursos divulgativos sobre accesibilidad digital y experiencia de usuario para reforzar la sensibilización del alumnado.</li>\n<li><strong>Debate guiado sobre inclusión digital:</strong><br />Se fomentará la reflexión sobre la importancia de diseñar tecnologías accesibles para todos los usuarios, relacionándolo con el impacto social del desarrollo web.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnq5ymn1-a9020pfvk</odePageId>
+      <odeBlockId>20260408124054JMXXNY</odeBlockId>
+      <blockName>Posibles actividades extraescolares (opcional)</blockName>
+      <iconName>discuss</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnq5ymn1-a9020pfvk</odePageId>
+          <odeBlockId>20260408124054JMXXNY</odeBlockId>
+          <odeIdeviceId>20260408135649306YJJ</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><ul>
+<li>Participación en jornadas o charlas relacionadas con desarrollo web, accesibilidad o tecnología.</li>
+<li>Invitación a profesionales del sector para compartir experiencias relacionadas con la accesibilidad digital.</li>
+</ul><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260408135649306YJJ","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<ul>\n<li>Participación en jornadas o charlas relacionadas con desarrollo web, accesibilidad o tecnología.</li>\n<li>Invitación a profesionales del sector para compartir experiencias relacionadas con la accesibilidad digital.</li>\n</ul>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mnq5ymn2-c5xtvma5v</odePageId>
+  <odeParentPageId>page-mnq5ymmu-doc5w92sr</odeParentPageId>
+  <pageName>6. Atribución y descarga</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Atribución y descarga</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Atribución y descarga</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleHtml</key>
+      <value></value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>description</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mnq5ymn2-c5xtvma5v</odePageId>
+      <odeBlockId>20260408124054OUYUFY</odeBlockId>
+      <blockName>Atribución del recurso</blockName>
+      <iconName>activity</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnq5ymn2-c5xtvma5v</odePageId>
+          <odeBlockId>20260408124054OUYUFY</odeBlockId>
+          <odeIdeviceId>20260408135746480FE0</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template"><div class="textIdeviceContent">
+            <div class="exe-text-activity">
+                <div><p>Este recurso educativo ha sido elaborado por:</p>
+<p><strong>Lorena Díaz Peláez</strong></p><p class="clearfix"></p></div>
+            </div></div></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"20260408135746480FE0","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Este recurso educativo ha sido elaborado por:</p>\n<p><strong>Lorena Díaz Peláez</strong></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnq5ymn2-c5xtvma5v</odePageId>
+      <odeBlockId>block-1775659771228-ozwji0ufe</odeBlockId>
+      <blockName>Licencia del recurso</blockName>
+      <iconName>activity</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnq5ymn2-c5xtvma5v</odePageId>
+          <odeBlockId>block-1775659771228-ozwji0ufe</odeBlockId>
+          <odeIdeviceId>idevice-1775659771225-561pb7wri</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Este material se publica bajo la licencia:</p>
+<p><strong>Creative Commons Reconocimiento – Compartir Igual 4.0 (CC BY-SA 4.0)</strong></p>
+<p>Esto permite su uso, adaptación y difusión, siempre que se reconozca la autoría y se comparta bajo la misma licencia.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1775659771225-561pb7wri","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Este material se publica bajo la licencia:</p>\n<p><strong>Creative Commons Reconocimiento – Compartir Igual 4.0 (CC BY-SA 4.0)</strong></p>\n<p>Esto permite su uso, adaptación y difusión, siempre que se reconozca la autoría y se comparta bajo la misma licencia.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mnq5ymn2-c5xtvma5v</odePageId>
+      <odeBlockId>block-1775659902209-mo7bv9rzo</odeBlockId>
+      <blockName>Descargar el archivo fuente</blockName>
+      <iconName>download</iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mnq5ymn2-c5xtvma5v</odePageId>
+          <odeBlockId>block-1775659902209-mo7bv9rzo</odeBlockId>
+          <odeIdeviceId>idevice-1775659902205-g3l2sii0h</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">"La Web Accesible: Reconstrucción Dinámica" (utilización del DOM)</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-description">Crear una herramienta que permita a usuarios con dificultades visuales modificar la estructura de cualquier página (aumentar tamaños de fuentes, cambiar contrastes de nodos específicos o reordenar párrafos) utilizando exclusivamente el árbol de nodos (DOM)</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-author">Lorena Díaz Peláez</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license">-</span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#107275;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
